@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { color-scheme: light; --page: 246 246 247; --side: 255 255 255; --card: 255 255 255; --raised: 240 240 242; --raised2: 228 228 232; --line: 217 217 222; --mute: 107 107 114; --ink: 24 24 27; --ink2: 63 63 70; --danger: 220 38 38; }
+:root[data-theme="dark"] { color-scheme: dark; --page: 17 17 17; --side: 25 25 25; --card: 34 34 34; --raised: 48 48 48; --raised2: 58 58 58; --line: 69 69 69; --mute: 163 163 163; --ink: 245 245 245; --ink2: 212 212 212; --danger: 248 113 113; }
+body { background: rgb(var(--page)); color: rgb(var(--ink)); }
